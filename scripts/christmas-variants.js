@@ -32,7 +32,11 @@
             thumb.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); show(); } });
             thumbs.append(thumb);
         });
-        carousel.querySelectorAll('.carousel-control-prev, .carousel-control-next').forEach(button => button.hidden = variant.images.length < 2);
+        carousel.querySelectorAll('.carousel-control-prev, .carousel-control-next').forEach(button => {
+            button.hidden = variant.images.length < 2;
+            button.style.display = variant.images.length < 2 ? 'none' : '';
+        });
+        new bootstrap.Carousel(carousel, { interval: false });
         document.querySelector('.product-item-name').textContent = variant.name;
         const description = document.getElementById('variant-description');
         description.replaceChildren();
