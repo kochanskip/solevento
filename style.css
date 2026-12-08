@@ -638,7 +638,8 @@ h3 {
 }
 
 /* Keep shop photos consistent despite different source proportions. */
-#productContainer .product-image {
+#productContainer .product-image,
+.product-card .product-image {
     aspect-ratio: 4 / 3;
     height: auto;
     max-height: none;

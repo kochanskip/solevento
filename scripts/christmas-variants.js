@@ -45,6 +45,16 @@
             paragraph.textContent = text;
             description.append(paragraph);
         });
+        const inspiration = document.createElement('p');
+        const collectionLink = document.createElement('a');
+        collectionLink.href = '../../../shop.html?collection=Chestnut%20Mountains';
+        collectionLink.textContent = 'Chestnut Mountains';
+        if (document.documentElement.lang === 'en') {
+            inspiration.append('A perfect addition to the ', collectionLink, ' series which this work took inspiration from');
+        } else {
+            inspiration.append('Uma adição perfeita à coleção ', collectionLink, ', que serviu de inspiração para este trabalho.');
+        }
+        description.append(inspiration);
         if (variant.details?.length) {
             const list = document.createElement('ul');
             variant.details.forEach(text => {
