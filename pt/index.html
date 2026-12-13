@@ -15,7 +15,7 @@
         <meta name="description" content="Cerâmica artesanal e workshops de olaria em Penela, perto de Coimbra. Descubra peças inspiradas na natureza e participe numa experiência criativa no coração de Portugal.">
         <meta name="keywords" content="cerâmica, olaria, artesanal, Penela, Coimbra, Portugal, workshops, aulas, grés, canecas, taças">
         <!-- Preload the first carousel image and thumbnail -->
-        <link rel="preload" href="../images/HomePage/News/ForestMug.jpeg" as="image" type="image/jpeg">
+        <link rel="preload" href="../images/HomePage/News/Christmas/LightUpHousesSet1-1200.webp" as="image" type="image/webp" imagesrcset="../images/HomePage/News/Christmas/LightUpHousesSet1-480.webp 480w, ../images/HomePage/News/Christmas/LightUpHousesSet1-800.webp 800w, ../images/HomePage/News/Christmas/LightUpHousesSet1-1200.webp 1200w" imagesizes="(min-width: 1200px) 1116px, 100vw">
         <link href="../scripts/bootstrap-5.3.7-dist/css/bootstrap.min.css" rel="stylesheet">
         <link href="../scripts/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
         <!-- Custom CSS -->
@@ -152,35 +152,66 @@
                 </div>
             </div>
         </section>
-        <section>
+        <section class="py-3">
             <div class="container">
-                <h3 class="section-heading">
-                </h3>
-                <div>
-                    <div class="row align-items-stretch">
-                        <!-- Image -->
-                        <div class="d-flex">
-                            <div class="w-100 d-flex">
-                                <img src="../images/HomePage/News/ForestMug.jpeg"
-                                style="object-position: 50% 60%"
-                                class="img-fluid craft-image rounded"
-                                alt="Caneca da Coleção Floresta"
-                                loading="lazy">
+                <div id="collectionsCarousel" class="carousel slide collections-carousel" aria-label="Destaques das coleções">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="collection-slide-image">
+                                <img src="../images/HomePage/News/Christmas/LightUpHousesSet1-1200.webp" srcset="../images/HomePage/News/Christmas/LightUpHousesSet1-480.webp 480w, ../images/HomePage/News/Christmas/LightUpHousesSet1-800.webp 800w, ../images/HomePage/News/Christmas/LightUpHousesSet1-1200.webp 1200w" sizes="(min-width: 1200px) 1116px, 100vw" class="img-fluid craft-image rounded" alt="Conjunto de sete decorações de Natal" decoding="async">
+                                <button class="carousel-control-prev" type="button" data-bs-target="#collectionsCarousel" data-bs-slide="prev" aria-label="Anterior">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true">
+                                    </span>
+                                </button>
+                                <button class="carousel-control-next" type="button" data-bs-target="#collectionsCarousel" data-bs-slide="next" aria-label="Seguinte">
+                                    <span class="carousel-control-next-icon" aria-hidden="true">
+                                    </span>
+                                </button>
+                            </div>
+                            <div class="collection-slide-caption forest-series-text">
+                                <p>Descubra casas iluminadas e árvores de Natal feitas à mão, com telhados cremosos e tons acolhedores de castanho castanha. Pequenas peças para trazer luz e aconchego à sua casa nesta época festiva. Explore a coleção de Natal na <a href="shop.html?collection=Christmas">Loja</a>.</p>
                             </div>
                         </div>
-                        <div>
-                            <div class="h-100 d-flex flex-column">
+                        <div class="carousel-item">
+                            <div class="collection-slide-image">
+                                <img src="../images/HomePage/News/ChestnutMountains/OilBurner1-1200.webp" srcset="../images/HomePage/News/ChestnutMountains/OilBurner1-480.webp 480w, ../images/HomePage/News/ChestnutMountains/OilBurner1-800.webp 800w, ../images/HomePage/News/ChestnutMountains/OilBurner1-1200.webp 1200w" sizes="(min-width: 1200px) 1116px, 100vw" class="img-fluid craft-image rounded" alt="Queimador de óleos da coleção Chestnut Mountains" loading="lazy" decoding="async">
+                                <button class="carousel-control-prev" type="button" data-bs-target="#collectionsCarousel" data-bs-slide="prev" aria-label="Anterior">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true">
+                                    </span>
+                                </button>
+                                <button class="carousel-control-next" type="button" data-bs-target="#collectionsCarousel" data-bs-slide="next" aria-label="Seguinte">
+                                    <span class="carousel-control-next-icon" aria-hidden="true">
+                                    </span>
+                                </button>
+                            </div>
+                            <div class="collection-slide-caption forest-series-text">
+                                <p>Vidrado cremoso e salpicado que se funde suavemente em tons de castanho castanha tostado, lembrando-nos silhuetas suaves de montanhas no inverno. Descubra agora a coleção Chestnut Mountains na <a href="shop.html?collection=Chestnut%20Mountains">Loja</a>.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="collection-slide-image">
+                                <img src="../images/HomePage/News/Forest/ForestMug-1200.webp" srcset="../images/HomePage/News/Forest/ForestMug-480.webp 480w, ../images/HomePage/News/Forest/ForestMug-800.webp 800w, ../images/HomePage/News/Forest/ForestMug-1200.webp 1200w" sizes="(min-width: 1200px) 1116px, 100vw" class="img-fluid craft-image rounded" style="object-position:50% 60%" alt="Caneca da Coleção Floresta" loading="lazy">
                                 <div class="forest-series-heading-container">
-                                    <img src="../images/ForestSeriesText.pt.svg"
-                                    alt="Coleção Floresta"
-                                    loading="lazy">
+                                    <img src="../images/ForestSeriesText.pt.svg" alt="Coleção Floresta" loading="lazy">
                                 </div>
-                                <div class="forest-series-text">
-                                    <p>A nossa nova Coleção Floresta já criou raízes. Inspirada nas texturas da floresta, nos cursos de água e na beleza que nos rodeia, descubra a nova coleção na <a href="shop.html">Loja</a>.
-                                    </p>
-                                </div>
+                                <button class="carousel-control-prev" type="button" data-bs-target="#collectionsCarousel" data-bs-slide="prev" aria-label="Anterior">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true">
+                                    </span>
+                                </button>
+                                <button class="carousel-control-next" type="button" data-bs-target="#collectionsCarousel" data-bs-slide="next" aria-label="Seguinte">
+                                    <span class="carousel-control-next-icon" aria-hidden="true">
+                                    </span>
+                                </button>
+                            </div>
+                            <div class="collection-slide-caption forest-series-text">
+                                <p>A nossa nova Coleção Floresta já criou raízes. Inspirada nas texturas da floresta, nos cursos de água e na beleza que nos rodeia, descubra a nova coleção na <a href="shop.html">Loja</a>.</p>
                             </div>
                         </div>
+                    </div>
+                    <div class="collection-slide-indicators">
+                        <button type="button" data-bs-target="#collectionsCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Natal">Natal</button>
+                        <button type="button" data-bs-target="#collectionsCarousel" data-bs-slide-to="1" aria-label="Chestnut Mountains">Chestnut Mountains</button>
+                        <button type="button" data-bs-target="#collectionsCarousel" data-bs-slide-to="2" aria-label="Floresta">Floresta</button>
                     </div>
                 </div>
             </div>
@@ -334,11 +365,11 @@
             <!-- Image -->
             <div class="col-md-6 d-flex">
                 <div class="w-100 d-flex align-items-center rounded">
-                    <img src="../images/About/WaterfallView-1200.webp" srcset="
-                    ../images/About/WaterfallView-400.webp 400w,
-                    ../images/About/WaterfallView-600.webp 600w,
-                    ../images/About/WaterfallView-800.webp 800w,
-                    ../images/About/WaterfallView-1200.webp 1200w"
+                    <img src="../images/About/AboutImage-1200.webp" srcset="
+                    ../images/About/AboutImage-400.webp 400w,
+                    ../images/About/AboutImage-600.webp 600w,
+                    ../images/About/AboutImage-800.webp 800w,
+                    ../images/About/AboutImage-1200.webp 1200w"
                     sizes="(max-width: 768px) 100vw,
                     (max-width: 1200px) 50vw,
                     800px"
